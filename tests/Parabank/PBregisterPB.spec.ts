@@ -16,12 +16,12 @@ test('PB-REGISTER', async ({ page }) => {
 //P3: toHaveTitle() : el título de una pestaña
   await expect (page).toHaveTitle("ParaBank | Register for Free Online Account Access");
 
- const usuario= 'teste87';
-   await page.locator('#customer\\.firstName').fill('Karin E');
-    await page.locator('#customer\\.lastName').fill('Nunez');
-  await page.locator('#customer\\.address\\.street').fill('Eliana@outlook.com');
+ const usuario = 'teste${Date.now()}';
+   await page.locator('#customer\\.firstName').fill('Rosa');
+    await page.locator('#customer\\.lastName').fill('Martinez');
+  await page.locator('#customer\\.address\\.street').fill('Rosa@outlook.com');
   await page.locator('#customer\\.address\\.city').fill('Lima');
-  await page.locator('#customer\\.address\\.state').fill('15021');
+  await page.locator('#customer\\.address\\.state').fill('15018');
   await page.locator('#customer\\.address\\.zipCode').fill('51312');
   await page.locator('#customer\\.phoneNumber').fill('965678954');
   await page.locator('#customer\\.ssn').fill('3245675434');

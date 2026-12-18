@@ -31,7 +31,7 @@ await page.getByRole('button', {name: 'login'});
 
 //paso 5: Validar que he llegado a la pantalla de Home
 //page-title= My account
-await expect (page.getByRole('heading', {name: 'My account'})).toBeDisabled();
+await expect (page.getByRole('heading', {name: 'My account'})).toBeVisible();
 
 //usando getByRole para validar un texto de página
 //await expect (page.getByRole('heading', {name: 'Mi cuenta'})).toBeVisible();

@@ -19,8 +19,8 @@ export default defineConfig({
 
   // Reportes
 reporter: [
-  ['html'],
-  ['github']
+  ['list'],
+  ['html', { open: 'never' }]
 ],
 
   use: {

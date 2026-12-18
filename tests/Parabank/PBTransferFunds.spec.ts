@@ -12,8 +12,8 @@ test('PB-TRANSFERFUNDS', async ({ page }) => {
   await expect(page).toHaveTitle("ParaBank | Welcome | Online Banking");
 
   //P2: Ingresar Usuario/Contraseña y hacer clic en el login
-  await page.locator('input[name="username"]').fill('teste17');
-  await page.locator('input[name="password"]').fill('teste17');
+  await page.locator('input[name="username"]').fill('teste87');
+  await page.locator('input[name="password"]').fill('teste87');
   await page.getByRole('button', { name: 'Log In' }).click();
 
 

@@ -24,7 +24,7 @@ await page.getByTestId('login-submit').click();
 
 //paso 5: Validar que he llegado a la pantalla de Home
 //page-title= My account
-await expect (page.getByRole('heading', {name: 'My account'})).toBeDisabled();
+await expect (page.getByRole('heading', {name: 'My account'})).toBeVisible();
 
 });
 

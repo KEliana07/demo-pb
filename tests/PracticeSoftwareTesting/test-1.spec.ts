@@ -10,5 +10,5 @@ test('test', async ({ page }) => {
   await page.getByTestId('password').click();
   await page.getByTestId('password').fill('welcome01');
   await page.getByTestId('login-submit').click();
-  await expect (page.getByRole('heading', {name: 'My account'})).toBeDisabled();
+  await expect (page.getByRole('heading', {name: 'My account'})).toBeVisible();
 });
