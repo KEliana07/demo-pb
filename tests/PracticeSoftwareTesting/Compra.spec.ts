@@ -7,11 +7,8 @@ test("TC-COMPRA-01 - CARRITO DE COMPRA", async({page}) =>{
 
     
 await page.goto("https://practicesoftwaretesting.com/", 
-    {
-        waitUntil: "domcontentloaded",
-    timeout: 60000
-    }
-);
+
+   );
 
 // Paso 1: Abrir la URL
 await expect (page).toHaveTitle("Practice Software Testing - Toolshop - v5.0");
@@ -61,8 +58,11 @@ if (cantidadTarjetas > 0){
 await page.getByTestId('add-to-cart').click();
 
 //11. validar mensaje "Producto añadido al carrito"
-const toast = page.getByRole('alert',{name:'Producto añadido al carrito' });
-await expect (toast).toBeVisible();
+//const toast = page.getByRole('alert',{name:'Add to cart' });
+//await expect (toast).toBeVisible();
+
+const toast = page.getByRole ('alert');
+await expect(toast).toContainText('Product added to shopping cart');
 
     //clic en Inicio para añadir nuevo producto
     await page.getByTestId("nav-home").click();
@@ -98,7 +98,7 @@ await expect (toast).toBeVisible();
     await page.getByTestId("add-to-cart").click();
 
     // Verifica que se muestre mensaje de agregado
-    const toast2 = page.getByRole('alert', { name: 'Producto añadido al carrito.' });
+    const toast2 = page.getByRole('alert', { name: 'Product added to shopping cart' });
     await expect(toast2).toBeVisible();
 
     // clic en Inicio para añadir nuevo producto

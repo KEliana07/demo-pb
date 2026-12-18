@@ -30,6 +30,7 @@ await page.getByTestId('login-submit').click();
 //page-title= My account
 await expect (page.getByRole('heading', {name: 'My account'})).toBeVisible();
 
+
 //paso 6: Click en boton Inicio
 await page.getByTestId('nav-home').click();
 

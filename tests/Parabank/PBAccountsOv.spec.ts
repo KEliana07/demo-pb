@@ -31,14 +31,14 @@ await expect(rightPanel).toContainText(/Account/);
 await expect(rightPanel).toContainText(/Balance\*?/);
 await expect(rightPanel).toContainText(/Available Amount/);
 
-const row45201 = rightPanel.getByRole('row', { name: /45201/ });
-await expect(row45201).toContainText('$315.50');
-await expect(row45201).toContainText('$315.50');
+const row44535 = rightPanel.getByRole('row', { name: /44535/ });
+await expect(row44535).toContainText('$415.50');
+await expect(row44535).toContainText('$415.50');
 
 // Validar cuenta con saldo negativo
-const row56412 = rightPanel.getByRole('row', { name: /56412/ });
-await expect(row56412).toContainText('$100.00');
-await expect(row56412).toContainText('$100.00');
+const row57744 = rightPanel.getByRole('row', { name: /57744/ });
+await expect(row57744).toContainText('$100.00');
+await expect(row57744).toContainText('$100.00');
 
 // Validar total y nota al pie
 await expect(rightPanel).toContainText(/Total\s*\$?515[.,]50/);

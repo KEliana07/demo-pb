@@ -32,9 +32,9 @@ await expect(rightPanel).toContainText(/Amount:/);
 await expect(rightPanel).toContainText(/$/);
 await page.locator('#amount').fill('3');
 await expect(rightPanel).toContainText(/From account #/);
-  await page.locator('#fromAccountId').selectOption('45201');
+  await page.locator('#fromAccountId').selectOption('44535');
 await expect(rightPanel).toContainText(/to account #/);
- await page.locator('#toAccountId').selectOption('45201');
+ await page.locator('#toAccountId').selectOption('57744');
 await page.getByRole('button', { name: 'Transfer' }).click();
   
 //Validar transferencia

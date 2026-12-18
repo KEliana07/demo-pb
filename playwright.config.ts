@@ -29,7 +29,7 @@ reporter: [
     actionTimeout: 15000,
 
     // Idioma del navegador
-    locale: 'es-ES',
+   // locale: 'es-ES',
 
     // Atributo personalizado para los test IDs
     testIdAttribute: 'data-test',
