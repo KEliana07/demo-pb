@@ -31,17 +31,17 @@ await expect(rightPanel).toContainText(/Account/);
 await expect(rightPanel).toContainText(/Balance\*?/);
 await expect(rightPanel).toContainText(/Available Amount/);
 
-const row44535 = rightPanel.getByRole('row', { name: /44535/ });
-await expect(row44535).toContainText('$415.50');
-await expect(row44535).toContainText('$415.50');
+const row13344 = rightPanel.getByRole('row', { name: /13344/ });
+await expect(row13344).toContainText('-$188.26');
+await expect(row13344).toContainText('	$0.00');
 
 // Validar cuenta con saldo negativo
-const row57744 = rightPanel.getByRole('row', { name: /57744/ });
-await expect(row57744).toContainText('$100.00');
-await expect(row57744).toContainText('$100.00');
+const row31548 = rightPanel.getByRole('row', { name: /31548/ });
+await expect(row31548).toContainText('$77.00');
+await expect(row31548).toContainText('$77.00');
 
 // Validar total y nota al pie
-await expect(rightPanel).toContainText(/Total\s*\$?515[.,]50/);
+await expect(rightPanel).toContainText(/Total\s*\$?31024[.,]53/);
 await expect(rightPanel).toContainText(/\*?Balance includes deposits that may be subject to holds\.?/);
 
 
