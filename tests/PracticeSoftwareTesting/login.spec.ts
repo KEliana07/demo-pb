@@ -1,6 +1,5 @@
 import {test, expect} from "@playwright/test"
-//import { assert } from "node:console";
-//import { text } from "node:stream/consumers";
+
 
 //Paso 1: Abrir la URL
 test("TC01 - Login Happy Path", async({page}) =>{
@@ -26,18 +25,13 @@ await page.getByTestId('password').fill('welcome01');
 //Paso 4: Click boton  "Iniciar sesión"
 await page.getByTestId('login-submit').click();
 
-//Usando getByRole para seleccionar un boton mediante su nombre
-await page.getByRole('button', {name: 'login'});
-
 //paso 5: Validar que he llegado a la pantalla de Home
 //page-title= My account
-await expect (page.getByTestId("page-title")).toContainText("Mi cuenta");
-
-//usando getByRole para validar un texto de página
-//await expect (page.getByRole('heading', {name: 'Mi cuenta'})).toBeVisible();
+await expect (page.getByRole('heading', {name: 'My account'})).toBeDisabled();
 
 //paso 6: Click en boton Inicio
-//await page.getByTestId('nav-home').click();
+await page.getByTestId('nav-home').click();
+
 
 
 
